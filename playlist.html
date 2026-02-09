@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini Spotify</title>
+  <link rel="stylesheet" href="playlist.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+</head>
+<body>
+<div class="songs-container">
+<h2>Popular Songs</h2>
+
+<div class="song-list">
+
+  <div class="song" onclick="playSong('songs/adiga-adiga.mp3.mp3','Adigaa','images/adigaa.jpg')">
+    <img src="images/adigaa.jpg">
+    <div>
+      <h4>Adigaa</h4>
+      <p>2023 • Album</p>
+    </div>
+  </div>
+
+  <div class="song" onclick="playSong('songs/neeveneeve.mp3.mp3','Neeve','images/neeve.jpg')">
+    <img src="images/neeve.jpg">
+    <div>
+      <h4>Neeve</h4>
+      <p>2010 • Album</p>
+    </div>
+  </div>
+
+  <div class="song" onclick="playSong('songs/terahoonlaga.mp3.mp3','Tera hoon laga','images/tera.jpg')">
+    <img src="images/tera.jpg">
+    <div>
+      <h4>Tera hone laga hoon</h4>
+      <p>2009 • Album</p>
+    </div>
+  </div>
+
+  <div class="song" onclick="playSong('songs/faded.mp3.mp3','Faded','images/faded.jpg')">
+    <img src="images/faded.jpg">
+    <div>
+      <h4>Faded</h4>
+      <p>2016 • Album</p>
+    </div>
+  </div>
+
+<div class="song" onclick="playSong('songs/onmyway.mp3 (2).mp3','On My Way','images/onmyway.jpg')">
+    <img src="images/onmyway.jpg">
+    <div>
+      <h4>On My Way</h4>
+      <p>2019 • Album</p>
+    </div>
+  </div>
+
+</div>
+</div>
+<!-- MINI PLAYER -->
+<div class="player">
+  <img id="player-img">
+  <span id="player-title">Select a song</span>
+
+  <div class="progress-wrapper">
+  <span id="currentTime"
+  class="time-left">0:00</span>
+
+  <input type="range" id="progress" value="0" min="0" max="100">
+  <span id="duration"
+  class ="time-right">0:00</span>
+</div>
+
+  <div class="controls">
+  <button onclick="prevSong()" class="control-btn">
+    <i class="fa-solid fa-backward-step"></i>
+  </button>
+
+  <button onclick="togglePlay()" id="playBtn" class="control-btn play">
+    <i class="fa-solid fa-play"></i>
+  </button>
+
+  <button onclick="nextSong()" class="control-btn">
+    <i class="fa-solid fa-forward-step"></i>
+  </button>
+</div>
+</div>
+<!-- NOW PLAYING OVERLAY -->
+<div class="now-playing" id="nowPlaying">
+  <button class="close-btn" onclick="closeNowPlaying()">←</button>
+
+  </div>
+</div>
+
+<audio id="audio"></audio>
+
+<script src="playlist.js"></script>
+</body>
+</html>
